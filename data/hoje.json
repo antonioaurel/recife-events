@@ -329,6 +329,26 @@
     "data_fim": "2026-12-10"
   },
   {
+    "id": "ig-pacodofrevo-2026-11-25-exposicao-rebulico-ultima-semana",
+    "data": "2026-11-25",
+    "categoria": "Exposição",
+    "horario": "",
+    "nome": "Exposição Rebuliço (última semana)",
+    "local": "Paço do Frevo",
+    "endereco": "",
+    "bairro": "Bairro do Recife",
+    "cidade": "Recife",
+    "preco": "Grátis às terças",
+    "gratis": null,
+    "descricao": "Desenhos, pinturas e esculturas de mais de 15 artistas sobre o imaginário circense, do Festival de Circo do Brasil.",
+    "resumo": "Desenhos, pinturas e esculturas de mais de 15 artistas sobre o imaginário circense, do Festival de Circo do Brasil.",
+    "link": "",
+    "fonte": "Instagram @pacodofrevo",
+    "fonte_link": "https://www.instagram.com/p/DgIMUUlkVwU/",
+    "origem": "instagram",
+    "data_fim": "2026-11-29"
+  },
+  {
     "id": "ig-visitrecife-2026-11-20-festival-animage",
     "data": "2026-11-25",
     "categoria": "Cinema",
